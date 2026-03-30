@@ -56,7 +56,7 @@ It handles conferences, hackathons, festivals, workshops, corporate events, and 
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/nexus-event-orchestrator.git
+git clone https://github.com/ArokyaMatthew/nexus-event-orchestrator.git
 
 # Open in browser
 # Just double-click index.html, or:
