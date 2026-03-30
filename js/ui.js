@@ -1,5 +1,5 @@
 // ============================================================
-// Nexus Event Orchestrator — UI Rendering Module
+// EventFlow AI — UI Rendering Module
 // ============================================================
 
 const UI = {

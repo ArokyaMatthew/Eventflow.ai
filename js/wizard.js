@@ -1,5 +1,5 @@
 // ============================================================
-// Nexus Event Orchestrator — Wizard Module (7-step event creation)
+// EventFlow AI — Wizard Module (7-step event creation)
 // ============================================================
 
 const Wizard = {

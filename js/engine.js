@@ -1,5 +1,5 @@
 // ============================================================
-// Nexus Event Orchestrator — Core AI Engine
+// EventFlow AI — Core AI Engine
 // ============================================================
 
 // ---- EVENT TYPE SYSTEM ----

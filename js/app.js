@@ -1,5 +1,5 @@
 // ============================================================
-// Nexus Event Orchestrator — Main App Controller
+// EventFlow AI — Main App Controller
 // ============================================================
 
 const App = {
@@ -46,8 +46,8 @@ const App = {
       if(auth){
         const nameEl = document.querySelector('.profile-name');
         const emailEl = document.querySelector('.profile-email');
-        if(nameEl) nameEl.textContent = auth.name || 'Nexus AI';
-        if(emailEl) emailEl.textContent = auth.email || 'agent@nexus.ai';
+        if(nameEl) nameEl.textContent = auth.name || 'EventFlow AI';
+        if(emailEl) emailEl.textContent = auth.email || 'agent@eventflow.ai';
       }
     }catch(e){}
   },
@@ -421,7 +421,7 @@ const App = {
   exportJSON(){
     const data = this.currentEventId ? this.state.current : {events:this.events};
     const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
-    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`nexus_${new Date().toISOString().slice(0,10)}.json`;a.click();URL.revokeObjectURL(a.href);UI.toast('Exported as JSON','success');
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`eventflow_${new Date().toISOString().slice(0,10)}.json`;a.click();URL.revokeObjectURL(a.href);UI.toast('Exported as JSON','success');
   },
   importJSON(){
     const input=document.createElement('input');input.type='file';input.accept='.json';

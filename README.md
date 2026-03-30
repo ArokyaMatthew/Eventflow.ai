@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔮 Nexus Event Orchestrator
+# ⚡ EventFlow AI
 
 **AI-Powered Agentic Event Planning with Constraint Satisfaction**
 
@@ -17,7 +17,7 @@
 
 ## ✨ What Is This?
 
-Nexus is an **agentic AI system** for event planning that combines:
+EventFlow AI is an **agentic AI system** for event planning that combines:
 
 - **Symbolic AI** (CSP Solver) — guarantees no hard constraint violations (room conflicts, speaker double-bookings, budget overruns)
 - **Neural-style Reasoning** (Agent Orchestrator) — weighted soft-constraint optimization with chain-of-thought explanations
@@ -56,7 +56,7 @@ It handles conferences, hackathons, festivals, workshops, corporate events, and 
 
 ```bash
 # Clone the repo
-git clone https://github.com/ArokyaMatthew/nexus-event-orchestrator.git
+git clone https://github.com/ArokyaMatthew/Eventflow.ai.git
 
 # Open in browser
 # Just double-click index.html, or:
@@ -115,7 +115,7 @@ xdg-open index.html     # Linux
 ## 📁 Project Structure
 
 ```
-nexus-event-orchestrator/
+eventflow-ai/
 ├── index.html              # Main application shell
 ├── login.html              # Authentication page
 ├── css/

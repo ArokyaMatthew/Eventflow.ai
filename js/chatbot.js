@@ -1,5 +1,5 @@
 // ============================================================
-// Nexus Event Orchestrator — Chatbot Module
+// EventFlow AI — Chatbot Module
 // ============================================================
 
 const Chatbot = {
@@ -9,7 +9,7 @@ const Chatbot = {
     const sp=s?.speakers||[]; const vn=s?.venues||[]; const ts=s?.timeSlots||[];
     const sess=s?.sessions||[]; const atts=s?.attendees||[]; const bud=s?.budget||{};
 
-    if(/^(hi|hello|hey|sup|yo)\b/.test(lo)) return 'Hello! I\'m your Nexus AI assistant. Ask me about your event — speakers, venues, budget, schedule, or how to use any feature.';
+    if(/^(hi|hello|hey|sup|yo)\b/.test(lo)) return 'Hello! I\'m your EventFlow AI assistant. Ask me about your event — speakers, venues, budget, schedule, or how to use any feature.';
 
     if(/speaker|team|performer|presenter/.test(lo)){
       if(/how many|count|total/.test(lo)) return `You have <b>${sp.length}</b> ${L('speakers')}.${sp.length?' Names: '+sp.map(x=>x.name).join(', ')+'.':' Add some via the '+L('speakers')+' tab.'}`;
@@ -55,7 +55,7 @@ const Chatbot = {
       return `No sessions yet. Add ${L('speakers')}, ${L('venues')}, and ${L('timeslots')}, then generate the AI schedule.`;
     }
 
-    if(/csp|constraint|backtrack|algorithm|solver|how.*(ai|work|schedule)/.test(lo)) return 'Nexus uses a <b>CSP solver</b> with arc consistency (AC-3) and backtracking search with MRV heuristic. It ensures no two speakers share the same venue+time, respects budget limits, and uses a <b>capacity-aware LCV heuristic</b> to match speakers to appropriately-sized venues.';
+    if(/csp|constraint|backtrack|algorithm|solver|how.*(ai|work|schedule)/.test(lo)) return 'EventFlow AI uses a <b>CSP solver</b> with arc consistency (AC-3) and backtracking search with MRV heuristic. It ensures no two speakers share the same venue+time, respects budget limits, and uses a <b>capacity-aware LCV heuristic</b> to match speakers to appropriately-sized venues.';
 
     if(/score|satisfaction|quality/.test(lo)){
       const sat=s?.satisfaction?.satisfaction||0;
@@ -66,9 +66,9 @@ const Chatbot = {
     if(/dashboard|overview|summary|status/.test(lo)) return `The <b>Dashboard</b> shows: schedule grid, 5 AI metrics, Analysis insights, and Scheduler Reasoning. Click the first icon in the nav.`;
     if(/undo|history|revert/.test(lo)) return `Click <b>"Undo"</b> in the sidebar Tools section to restore the previous state.`;
     if(/export|import|save|load|json|backup/.test(lo)) return `<b>Export JSON</b>: Downloads your event as a .json file. <b>Import JSON</b>: Loads a previously exported event. Both are in the sidebar.`;
-    if(/event.?type|conference|hackathon|festival|workshop|corporate/.test(lo)) return `Nexus supports 6 event types: <b>Conference, Hackathon, Festival, Workshop, Corporate, Custom</b>. Each has unique labels. Current type: <b>${s?.eventType||'Not set'}</b>.`;
+    if(/event.?type|conference|hackathon|festival|workshop|corporate/.test(lo)) return `EventFlow AI supports 6 event types: <b>Conference, Hackathon, Festival, Workshop, Corporate, Custom</b>. Each has unique labels. Current type: <b>${s?.eventType||'Not set'}</b>.`;
     if(/dark.?mode|theme|light/.test(lo)) return 'Click the 🌙 icon at the bottom of the nav panel to toggle dark/light mode.';
-    if(/feature|what.*(can|do)|capabilit/.test(lo)) return 'Nexus offers: <b>AI-optimized scheduling</b> (CSP solver), <b>capacity-aware venue assignment</b>, <b>budget tracking</b>, <b>chain-of-thought reasoning</b>, <b>multi-agent orchestration</b>, <b>undo/redo</b>, <b>export/import</b>, <b>6 event types</b>, <b>dark mode</b>, and this <b>AI chatbot</b>.';
+    if(/feature|what.*(can|do)|capabilit/.test(lo)) return 'EventFlow AI offers: <b>AI-optimized scheduling</b> (CSP solver), <b>capacity-aware venue assignment</b>, <b>budget tracking</b>, <b>chain-of-thought reasoning</b>, <b>multi-agent orchestration</b>, <b>undo/redo</b>, <b>export/import</b>, <b>6 event types</b>, <b>dark mode</b>, and this <b>AI chatbot</b>.';
     if(/thank|thanks/.test(lo)) return 'You\'re welcome! Let me know if you need anything else.';
 
     return `I can help with: <b>speakers</b>, <b>venues</b>, <b>time slots</b>, <b>budget</b>, <b>attendees</b>, <b>scheduling</b>, <b>AI score</b>, <b>features</b>, <b>export/import</b>, and more. Try asking "How many speakers do I have?" or "How does the AI work?"`;
